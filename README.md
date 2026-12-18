@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0051-n-queens) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0143-reorder-list) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0056-merge-intervals) |
 | [0295-find-median-from-data-stream](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0295-find-median-from-data-stream) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0628-maximum-product-of-three-numbers) |
