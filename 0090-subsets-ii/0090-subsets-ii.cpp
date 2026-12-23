@@ -14,18 +14,17 @@ void x(vector<int>&a,int i,vector<int>& p,set<vector<int>>&ans){
 
 //  p.pop_back();
 //   x(a,i+1,ans);
+
    
-for(int  j= i;j< a.size();j++){
-   
-    p.push_back(a[j]);
-    x(a,j+1,p,ans);
-    ans.insert(p);
+    p.push_back(a[i]);
+    x(a,i+1,p,ans);
+    
      p.pop_back();
    
-    x(a,j+1,p,ans);
+    x(a,i+1,p,ans);
      
 
-}
+
 
 
 }
