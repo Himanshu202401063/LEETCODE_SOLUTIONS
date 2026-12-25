@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0037-sudoku-solver) |
 | [0133-clone-graph](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0133-clone-graph) |
 | [0142-linked-list-cycle-ii](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0142-linked-list-cycle-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0166-fraction-to-recurring-decimal) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0042-trapping-rain-water) |
@@ -352,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0289-game-of-life) |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
@@ -536,4 +540,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0142-linked-list-cycle-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
