@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0031-next-permutation) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
 | [0493-reverse-pairs](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0493-reverse-pairs) |
 | [0973-k-closest-points-to-origin](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0973-k-closest-points-to-origin) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0300-longest-increasing-subsequence](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0493-reverse-pairs](https://github.com/Himanshu202401063/LEETCODE_SOLUTIONS/tree/master/0493-reverse-pairs) |
